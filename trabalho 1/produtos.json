@@ -1,0 +1,167 @@
+[
+    {
+        "id": "1",
+        "nome": "Arroz Branco 5kg",
+        "preco": "24.9"
+    },
+    {
+        "id": "2",
+        "nome": "Feij\u00e3o Carioca 1kg",
+        "preco": "8.99"
+    },
+    {
+        "id": "3",
+        "nome": "\u00d3leo de Soja 900ml",
+        "preco": "7.5"
+    },
+    {
+        "id": "4",
+        "nome": "Macarr\u00e3o Espaguete 500g",
+        "preco": "4.99"
+    },
+    {
+        "id": "5",
+        "nome": "Caf\u00e9 em P\u00f3 500g",
+        "preco": "15.9"
+    },
+    {
+        "id": "6",
+        "nome": "A\u00e7\u00facar Refinado 1kg",
+        "preco": "4.29"
+    },
+    {
+        "id": "7",
+        "nome": "Leite Integral 1L",
+        "preco": "5.79"
+    },
+    {
+        "id": "8",
+        "nome": "Papel Higi\u00eanico 12 rolos",
+        "preco": "19.9"
+    },
+    {
+        "id": "9",
+        "nome": "Detergente L\u00edquido 500ml",
+        "preco": "2.99"
+    },
+    {
+        "id": "10",
+        "nome": "Sab\u00e3o em P\u00f3 1kg",
+        "preco": "12.9"
+    },
+    {
+        "id": "11",
+        "nome": "\u00c1gua Sanit\u00e1ria 2L",
+        "preco": "8.5"
+    },
+    {
+        "id": "12",
+        "nome": "Amaciante 2L",
+        "preco": "16.9"
+    },
+    {
+        "id": "13",
+        "nome": "P\u00e3o de Forma 500g",
+        "preco": "7.99"
+    },
+    {
+        "id": "14",
+        "nome": "Margarina 500g",
+        "preco": "8.49"
+    },
+    {
+        "id": "15",
+        "nome": "Sabonete 90g",
+        "preco": "2.99"
+    },
+    {
+        "id": "16",
+        "nome": "Escova de Dentes",
+        "preco": "5.99"
+    },
+    {
+        "id": "17",
+        "nome": "Pasta de Dente 90g",
+        "preco": "4.29"
+    },
+    {
+        "id": "18",
+        "nome": "Desodorante Roll-on",
+        "preco": "12.9"
+    },
+    {
+        "id": "19",
+        "nome": "Shampoo 350ml",
+        "preco": "15.9"
+    },
+    {
+        "id": "20",
+        "nome": "Condicionador 350ml",
+        "preco": "16.9"
+    },
+    {
+        "id": "21",
+        "nome": "Pano de Ch\u00e3o",
+        "preco": "6.99"
+    },
+    {
+        "id": "22",
+        "nome": "Vassoura",
+        "preco": "19.9"
+    },
+    {
+        "id": "23",
+        "nome": "Rodo",
+        "preco": "22.9"
+    },
+    {
+        "id": "24",
+        "nome": "Esponja de Lou\u00e7a 3un",
+        "preco": "4.99"
+    },
+    {
+        "id": "25",
+        "nome": "Saco de Lixo 50L 100un",
+        "preco": "13.9"
+    },
+    {
+        "id": "26",
+        "nome": "Creme de Leite 200g",
+        "preco": "3.99"
+    },
+    {
+        "id": "27",
+        "nome": "Milho em Conserva 200g",
+        "preco": "3.49"
+    },
+    {
+        "id": "28",
+        "nome": "Sardinha em Lata 125g",
+        "preco": "6.99"
+    },
+    {
+        "id": "29",
+        "nome": "Molho de Tomate 340g",
+        "preco": "2.99"
+    },
+    {
+        "id": "30",
+        "nome": "Biscoito Cream Cracker 400g",
+        "preco": "5.99"
+    },
+    {
+        "id": "0",
+        "nome": "Gelatina Sabores",
+        "preco": "1.57"
+    },
+    {
+        "id": "31",
+        "nome": "Bolacha Recheada Richester",
+        "preco": "3.99"
+    },
+    {
+        "id": "1",
+        "nome": "aa",
+        "preco": "111"
+    }
+]
